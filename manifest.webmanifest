@@ -1,0 +1,14 @@
+{
+  "name": "Családi Kassza",
+  "short_name": "Kassza",
+  "description": "Családi költségvetés közös Google Drive-szinkronnal",
+  "lang": "hu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#0e5a35",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

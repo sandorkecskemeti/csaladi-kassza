@@ -1,0 +1,64 @@
+Családi Kassza 5.3 – telepítés és csatlakozás
+
+Az app kétféleképpen használható, ugyanazokkal az adatokkal:
+- Android-app: a csaladi-kassza-5.3.apk fájl telepítésével.
+- Webes felület: böngészőből (telefonon is), a családfőtől kapott webcímen.
+A család adatai egy közös fájlban vannak a családfő Google Drive-ján. Minden készülék ezt a fájlt szinkronizálja.
+
+
+0. Teendő egyszer, a Google-fiók beállításában (családfő)
+- A Google-bejelentkezés tesztüzemben van, ezért a Google csak azokat engedi be, akik fel vannak véve tesztfelhasználónak.
+- Google Cloud Console → „OAuth consent screen” (OAuth hozzájárulási képernyő) → „Test users” → add hozzá minden családtag Gmail-címét (a sajátodat is).
+- Akit nem veszel fel, annál a Google „Hozzáférés letiltva” üzenetet mutat.
+
+
+1. Első telepítés (családfő)
+a) Telepítsd az appot (vagy nyisd meg a webcímet), és az első képernyőn add meg a családtagokat, a típusukat (családfő, családtag, gyerek), és hogy ki mit lát.
+b) Beállítás fül → „Drive összekötése”. Jelentkezz be a Google-fiókoddal, és engedélyezd a hozzáférést. Ekkor létrejön a családi fájl a Drive-odon.
+c) Beállítás fül → „Családtag Google e-mail címe a megosztáshoz”: írd be a családtag Gmail-címét → „Megosztás”. Ez adja meg neki a hozzáférést a családi fájlhoz.
+d) A Beállítás fülön lévő meghívókódot küldd el neki (pl. üzenetben). A kód az első Drive-szinkron után jelenik meg.
+
+Fontos: a meghívókód önmagában NEM ad hozzáférést. Csak megmondja az appnak, melyik családi fájlhoz kell csatlakozni. A hozzáférést a c) lépésben adott megosztás adja. Ha valaki megosztás nélkül próbál csatlakozni, a „A megosztott családi fájl nem érhető el” hibát kapja.
+
+
+2. Csatlakozás (családtag)
+- Android: töltsd le a csaladi-kassza-5.3.apk fájlt, nyisd meg és telepítsd. Ha a telefon kérdezi, engedélyezd az ismeretlen forrásból való telepítést ennél a fájlnál.
+- Web: nyisd meg a családfőtől kapott webcímet. Telefonon a böngésző menüjében a „Hozzáadás a kezdőképernyőhöz” paranccsal appként is elmentheted.
+- A Drive-hoz Google-fiók kell. Ha van Gmail-címed, az már Google-fiók: ugyanazzal a címmel és jelszóval jelentkezz be.
+Lépések:
+a) Az első képernyő alján illeszd be a meghívókódot, majd nyomd meg a „Csatlakozás meghívókóddal” gombot.
+b) Jelentkezz be a saját Google-fiókoddal (Androidon ez automatikusan megnyílik; weben a Beállítás fülön a „Drive összekötése” gombbal), és engedélyezd a hozzáférést.
+c) A szinkron után válaszd ki magad a családtagok listájából. A választás a Google-fiókodhoz kötődik: a következő készülékeden automatikusan felismer, és más fiókból nem lehet a nevedben belépni. Ha tévedtél, a családfő a Család fülön (Szerkesztés) törölheti a kötést.
+
+
+3. Használat
+- Bevételt és kiadást a + gombbal rögzíthetsz.
+- Fix tétel: ha bejelölöd a „Fix tétel” négyzetet, az app minden hónapban, ugyanazon a napon automatikusan rögzíti a tételt (másolatként), amint az a nap eljön. Ha néhány hónapig nem nyitod meg az appot, a kimaradt hónapokat pótolja.
+  Leállítás: a tétel szerkesztésénél vedd ki a pipát, vagy törléskor válaszd a „Törlöm, és leállítom az ismétlést” lehetőséget, vagy a Keretek fülön a „Rögzített havi tételek” listában nyomd meg a × gombot. Egy hónap törlése (csak ezt a hónapot) nem állítja le az ismétlést, és a törölt hónap nem jön vissza.
+- Számlát vagy nyugtát a Szkennerek fülön fényképezhetsz be (Android 10-től közvetlenül a kamera indul, a fotó a Pictures/CsaladiKassza mappába is elmentődik). A szövegfelismeréshez internet kell.
+- Tételt a felírója és a családfő módosíthat vagy törölhet.
+
+
+4. Szinkronizálás és internet nélküli használat
+- Internet nélkül is rögzíthetsz. A tételek a készüléken tárolódnak, és amint van internet, szinkronizálnak.
+- Szinkron történik: minden mentés után kb. 2 másodperccel, az app megnyitásakor, előtérbe kerülésekor, a hálózat visszatérésekor és 5 percenként.
+- A fejlécben látszik az állapot: „☁ szinkronizálva 14:05” = kész; „☁ szinkronizál…” = folyamatban; „☁ szinkron hiba” = a Beállítás fülön látod az okát.
+- Ha többen egyszerre rögzítenek, minden új tétel megmarad (a szinkron egyesít, nem ír felül). Ha ugyanazt a tételt két készüléken is módosítják, a később mentett változat marad meg.
+- Törlés: a törölt tétel a többi készülékről is eltűnik, és nem jön vissza.
+
+
+5. Google-bejelentkezés tesztüzemben (kb. 7 naponta)
+- Tesztüzemben a Google kb. 7 nap után lejárttá teszi a bejelentkezést. Ilyenkor a fejlécben „☁ szinkron hiba” látszik, és a Beállítás fülön ez áll: „A Google bejelentkezés lejárt”.
+- Teendő: Beállítás fül → „Google-fiók újracsatlakoztatása” (weben: „Drive szinkron most”), majd jelentkezz be újra.
+- Ha nem csatlakozol újra: az app tovább működik, a rögzített tételek megmaradnak a készüléken, csak a többiekhez nem jutnak el. Az újracsatlakozás után minden automatikusan szinkronizál. Adat nem vész el.
+
+
+6. Frissítés a korábbi (4.3 / 5.2) APK-ról
+Az új APK más aláírással készült, ezért a telefon nem engedi a régire telepíteni: előbb el kell távolítani a régit. Az eltávolítás törli a készüléken tárolt adatokat, ezért előtte:
+a) Beállítás fül → „Drive szinkron most”, és várd meg a „szinkron kész” üzenetet.
+b) Másold ki és mentsd el a Beállítás fülön lévő meghívókódot (a családfő is!).
+c) Biztonsági mentésként: Beállítás fül → „Mentés letöltése (JSON)”.
+Utána: töröld a régi appot, telepítsd az újat, és az első képernyőn csatlakozz a kimásolt meghívókóddal (a családfő is így, ne hozzon létre új családot). Jelentkezz be a Google-fiókoddal, és válaszd ki magad.
+
+
+Adatvédelmi megjegyzés: a „csak a sajátját látja” és a „rejtett tétel” beállítás az appon belül rejti el a tételeket. A közös családi fájlhoz azonban mindenki hozzáfér, akivel megosztották, így aki ért hozzá, a Drive-ból a teljes fájlt el tudja olvasni. Igazán bizalmas adatot ne rögzíts rejtett tételként.
